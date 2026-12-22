@@ -23,7 +23,7 @@ import android.widget.Toast
 class MainActivity : Activity() {
 
     // === À MODIFIER SI TON DOMAINE CHANGE (puis recompiler l'APK) ===
-    private val START_URL = "https://cinefilms.free.nf/tv_code.php"
+    private val START_URL = "https://cinefilms.lol/tv_code.php"
 
     private lateinit var root: FrameLayout
     private lateinit var web: WebView
